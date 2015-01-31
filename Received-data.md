@@ -1,3 +1,6 @@
+### op add
+    :jtv MODE #secretobsession +o wbmbot
+
 ### on connect
     :wbmbot.tmi.twitch.tv 353 wbmbot = #secretobsession :wbmbot
     :wbmbot.tmi.twitch.tv 366 wbmbot #secretobsession :End of /NAMES list
