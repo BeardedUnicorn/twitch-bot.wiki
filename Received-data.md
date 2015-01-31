@@ -19,3 +19,6 @@
     :secretobsession!secretobsession@secretobsession.tmi.twitch.tv PART #secretobsession
     :jtv MODE #secretobsession -o secretobsession
 
+### join received ~60 sec later 
+    :secretobsession!secretobsession@secretobsession.tmi.twitch.tv JOIN #secretobsession
+    :jtv MODE #secretobsession +o secretobsession
